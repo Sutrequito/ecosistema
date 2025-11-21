@@ -1,0 +1,26 @@
+# Maven
+target/
+*.log
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# VSCode
+.vscode/
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ
+.idea/
+*.iml
+out/
